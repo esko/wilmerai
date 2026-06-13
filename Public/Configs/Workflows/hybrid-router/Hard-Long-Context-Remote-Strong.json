@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {
+      "title": "Respond with remote-strong",
+      "type": "Standard",
+      "agentName": "Strong Remote Responder",
+      "systemPrompt": "Continue the recent conversation and answer the user's current request directly. This route handles difficult reasoning and long-context work. Work carefully, verify important conclusions, and respect all system instructions included in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 60,
+      "endpointName": "Remote-Strong-Endpoint",
+      "preset": "Remote-Strong-Preset",
+      "maxResponseSizeInTokens": 16000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

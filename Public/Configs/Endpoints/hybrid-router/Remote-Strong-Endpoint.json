@@ -1,0 +1,23 @@
+{
+  "modelNameForDisplayOnly": "LiteLLM Remote Strong",
+  "endpoint": "http://127.0.0.1:4000",
+  "apiKey": "env:LITELLM_MASTER_KEY",
+  "apiTypeConfigFileName": "Open-AI-API",
+  "maxContextTokenSize": 131072,
+  "modelNameToSendToAPI": "remote-strong",
+  "promptTemplate": "chatml",
+  "addGenerationPrompt": true,
+  "trimBeginningAndEndLineBreaks": true,
+  "dontIncludeModel": false,
+  "removeThinking": false,
+  "startThinkTag": "<think>",
+  "endThinkTag": "</think>",
+  "expectOnlyClosingThinkTag": false,
+  "addTextToStartOfSystem": false,
+  "textToAddToStartOfSystem": "",
+  "addTextToStartOfPrompt": false,
+  "textToAddToStartOfPrompt": "",
+  "addTextToStartOfCompletion": false,
+  "textToAddToStartOfCompletion": "",
+  "ensureTextAddedToAssistantWhenChatCompletion": false
+}

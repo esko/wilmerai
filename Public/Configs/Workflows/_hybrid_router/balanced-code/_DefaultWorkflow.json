@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "title": "Create local coding draft",
+      "type": "Standard",
+      "agentName": "Balanced Local Draft",
+      "systemPrompt": "Continue the conversation and solve the user's coding request. Produce a complete, technically correct draft with maintainable code and concise explanation. Respect all system instructions in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 30,
+      "endpointName": "Local-Code-Endpoint",
+      "preset": "Local-Code-Preset",
+      "maxResponseSizeInTokens": 10000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": false
+    },
+    {
+      "title": "Review and finalize with economical remote model",
+      "type": "Standard",
+      "agentName": "Balanced Remote Finalizer",
+      "systemPrompt": "You are the final reviewer for a coding response. Correct concrete errors, fill requirement gaps, and return only the complete final answer to the user. Preserve good work from the local draft and respect all system instructions in the conversation.",
+      "prompt": "Review the local draft against the recent conversation and return the corrected final response.\n\n<local_draft>\n{agent1Output}\n</local_draft>",
+      "lastMessagesToSendInsteadOfPrompt": 30,
+      "endpointName": "Remote-Cheap-Endpoint",
+      "preset": "Remote-Cheap-Preset",
+      "maxResponseSizeInTokens": 10000,
+      "addUserTurnTemplate": true,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

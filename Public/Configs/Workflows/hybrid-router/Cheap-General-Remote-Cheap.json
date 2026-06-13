@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {
+      "title": "Respond with remote-cheap",
+      "type": "Standard",
+      "agentName": "Economical Remote Responder",
+      "systemPrompt": "Continue the recent conversation and answer the user's current request directly. Be helpful, clear, and appropriately concise. Respect all system instructions included in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 30,
+      "endpointName": "Remote-Cheap-Endpoint",
+      "preset": "Remote-Cheap-Preset",
+      "maxResponseSizeInTokens": 8000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

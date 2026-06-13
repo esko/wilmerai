@@ -1,0 +1,18 @@
+{
+  "CODING": {
+    "description": "Software engineering, programming, debugging, code review, architecture, command-line work, configuration, or requests whose expected answer substantially involves code. Use this for normal coding work unless it is sensitive/private or unusually difficult and long-context.",
+    "workflow": "Coding-Local-Code"
+  },
+  "SENSITIVE_PRIVATE": {
+    "description": "Requests containing or likely to expose credentials, API keys, private source code, proprietary business data, personal information, confidential documents, local file contents, security-sensitive details, or anything the user would reasonably expect to remain on-device. This category takes priority over every remote route.",
+    "workflow": "Sensitive-Private-Local-Heavy"
+  },
+  "HARD_LONG_CONTEXT": {
+    "description": "Non-sensitive requests requiring difficult multi-step reasoning, careful synthesis across a large conversation or document context, complex planning, deep analysis, or stronger capability than the ordinary coding and general routes.",
+    "workflow": "Hard-Long-Context-Remote-Strong"
+  },
+  "CHEAP_GENERAL": {
+    "description": "Ordinary non-sensitive questions, everyday conversation, rewriting, summarization, brainstorming, simple factual or explanatory requests, and all other work that does not require a specialized coding, private, or strong long-context route.",
+    "workflow": "Cheap-General-Remote-Cheap"
+  }
+}

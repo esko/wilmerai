@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {
+      "title": "Respond privately with local-heavy",
+      "type": "Standard",
+      "agentName": "Private Local Responder",
+      "systemPrompt": "Continue the recent conversation and answer the user's current request directly. This route is local-only because the content may be private or sensitive. Do not suggest sending the supplied content to remote services. Respect all system instructions included in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 30,
+      "endpointName": "Local-Heavy-Endpoint",
+      "preset": "Local-Heavy-Preset",
+      "maxResponseSizeInTokens": 12000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

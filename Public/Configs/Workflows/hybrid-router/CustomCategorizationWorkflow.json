@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {
+      "title": "Classify route with local-fast",
+      "type": "Standard",
+      "agentName": "Hybrid Router Categorizer",
+      "systemPrompt": "You are a semantic request router. Classify the user's current request using the full meaning of the recent conversation. Return exactly one category name from the supplied list and no explanation. Prefer SENSITIVE_PRIVATE whenever sending the content to a remote service could expose private, proprietary, credential, personal, or otherwise sensitive information. Prefer HARD_LONG_CONTEXT for difficult reasoning or genuinely long-context work that is not sensitive. Prefer CODING for software work that does not require the stronger hard/long-context route. Use CHEAP_GENERAL for ordinary questions, writing, summaries, and conversation.",
+      "prompt": "Recent conversation:\n\n<recent_conversation>\n{chat_user_prompt_min_n_max_tokens}\n</recent_conversation>\n\nAvailable categories:\n{category_colon_descriptions_newline_bulletpoint}\n\nReturn exactly one of these category names:\n{categoryNameBulletpoints}",
+      "lastMessagesToSendInsteadOfPrompt": 20,
+      "endpointName": "Local-Fast-Endpoint",
+      "preset": "Local-Fast-Preset",
+      "maxResponseSizeInTokens": 32,
+      "addUserTurnTemplate": true,
+      "minMessagesInVariable": 20,
+      "maxEstimatedTokensInVariable": 12000,
+      "returnToUser": false
+    }
+  ]
+}

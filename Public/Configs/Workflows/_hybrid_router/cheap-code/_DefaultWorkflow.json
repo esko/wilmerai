@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {
+      "title": "Cheap local-first coding response",
+      "type": "Standard",
+      "agentName": "Cheap Local Code Responder",
+      "systemPrompt": "Continue the recent conversation and answer the user's current coding request directly. Prefer correct, maintainable code and concise technical explanations. This profile must stay local and must not send the conversation to a remote service. Respect all system instructions included in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 30,
+      "endpointName": "Local-Code-Endpoint",
+      "preset": "Local-Code-Preset",
+      "maxResponseSizeInTokens": 8000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

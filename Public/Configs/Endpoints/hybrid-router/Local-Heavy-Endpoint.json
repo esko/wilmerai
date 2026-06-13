@@ -1,0 +1,23 @@
+{
+  "modelNameForDisplayOnly": "oMLX Local Heavy",
+  "endpoint": "http://127.0.0.1:8000",
+  "apiKey": "env:OMLX_API_KEY",
+  "apiTypeConfigFileName": "Open-AI-API",
+  "maxContextTokenSize": 32768,
+  "modelNameToSendToAPI": "local-heavy",
+  "promptTemplate": "chatml",
+  "addGenerationPrompt": true,
+  "trimBeginningAndEndLineBreaks": true,
+  "dontIncludeModel": false,
+  "removeThinking": false,
+  "startThinkTag": "<think>",
+  "endThinkTag": "</think>",
+  "expectOnlyClosingThinkTag": false,
+  "addTextToStartOfSystem": false,
+  "textToAddToStartOfSystem": "",
+  "addTextToStartOfPrompt": false,
+  "textToAddToStartOfPrompt": "",
+  "addTextToStartOfCompletion": false,
+  "textToAddToStartOfCompletion": "",
+  "ensureTextAddedToAssistantWhenChatCompletion": false
+}

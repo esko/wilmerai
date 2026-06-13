@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {
+      "title": "Direct local-heavy response",
+      "type": "Standard",
+      "agentName": "Local Heavy Responder",
+      "systemPrompt": "Continue the recent conversation and answer the user's current request directly. Work carefully through difficult requests while keeping all content on the local endpoint. Respect all system instructions included in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 60,
+      "endpointName": "Local-Heavy-Endpoint",
+      "preset": "Local-Heavy-Preset",
+      "maxResponseSizeInTokens": 16000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

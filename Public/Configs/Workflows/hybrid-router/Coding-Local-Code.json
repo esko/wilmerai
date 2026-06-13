@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {
+      "title": "Respond with local-code",
+      "type": "Standard",
+      "agentName": "Local Code Responder",
+      "systemPrompt": "Continue the recent conversation and answer the user's current request directly. You are the coding route: prioritize correct, maintainable code, precise technical reasoning, and concise explanations. Respect all system instructions included in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 30,
+      "endpointName": "Local-Code-Endpoint",
+      "preset": "Local-Code-Preset",
+      "maxResponseSizeInTokens": 12000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

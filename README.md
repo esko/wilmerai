@@ -355,6 +355,15 @@ Helpful developer docs can be found in [/Docs/Developer_Docs/](Docs/Developer_Do
 
 ## Quick-ish Setup
 
+### Hybrid oMLX + LiteLLM Router
+
+This fork includes a ready-to-run local/remote profile for Codex, OpenCode, and
+other OpenAI-compatible clients. Wilmer remains the workflow front door, oMLX
+serves local aliases, and LiteLLM normalizes remote providers.
+
+See [integrations/hybrid-router/README.md](integrations/hybrid-router/README.md)
+for setup, model profiles, health checks, and the one-command Fish launcher.
+
 ### Youtube Videos
 
 [![WilmerAI and Open WebUI Install on Fresh Windows 11 Desktop](https://img.youtube.com/vi/KDpbxHMXmTs/0.jpg)](https://www.youtube.com/watch?v=KDpbxHMXmTs "WilmerAI and Open WebUI Install on Fresh Windows 11 Desktop")

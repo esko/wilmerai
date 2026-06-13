@@ -1,0 +1,28 @@
+model_list:
+  - model_name: remote-cheap
+    litellm_params:
+      model: os.environ/HYBRID_REMOTE_CHEAP_MODEL
+      api_key: os.environ/OPENAI_API_KEY
+
+  - model_name: remote-strong
+    litellm_params:
+      model: os.environ/HYBRID_REMOTE_STRONG_MODEL
+      api_key: os.environ/OPENAI_API_KEY
+
+  - model_name: remote-openrouter-cheap
+    litellm_params:
+      model: openrouter/google/gemini-2.5-flash
+      api_key: os.environ/OPENROUTER_API_KEY
+      api_base: https://openrouter.ai/api/v1
+
+  - model_name: remote-openrouter-strong
+    litellm_params:
+      model: openrouter/anthropic/claude-sonnet-4
+      api_key: os.environ/OPENROUTER_API_KEY
+      api_base: https://openrouter.ai/api/v1
+
+litellm_settings:
+  drop_params: true
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

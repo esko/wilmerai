@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "title": "Create deep local coding draft",
+      "type": "Standard",
+      "agentName": "Best Local Heavy Draft",
+      "systemPrompt": "Continue the conversation and solve the user's coding request carefully. Analyze architecture, edge cases, correctness, and maintainability before producing a complete draft. Respect all system instructions in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 60,
+      "endpointName": "Local-Heavy-Endpoint",
+      "preset": "Local-Heavy-Preset",
+      "maxResponseSizeInTokens": 14000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": false
+    },
+    {
+      "title": "Critique and finalize with strong remote model",
+      "type": "Standard",
+      "agentName": "Best Remote Strong Finalizer",
+      "systemPrompt": "You are the senior final reviewer for a difficult coding response. Check the local draft against the full request, find subtle bugs or omissions, and return only a complete corrected final answer. Respect all system instructions in the conversation.",
+      "prompt": "Review and improve the local-heavy draft below using the recent conversation as the source of truth.\n\n<local_draft>\n{agent1Output}\n</local_draft>",
+      "lastMessagesToSendInsteadOfPrompt": 60,
+      "endpointName": "Remote-Strong-Endpoint",
+      "preset": "Remote-Strong-Preset",
+      "maxResponseSizeInTokens": 16000,
+      "addUserTurnTemplate": true,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}

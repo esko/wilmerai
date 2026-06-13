@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    {
+      "title": "Direct local-fast response",
+      "type": "Standard",
+      "agentName": "Local Fast Responder",
+      "systemPrompt": "Continue the recent conversation and answer the user's current request directly. Be fast, helpful, and concise. Respect all system instructions included in the conversation.",
+      "prompt": "",
+      "lastMessagesToSendInsteadOfPrompt": 30,
+      "endpointName": "Local-Fast-Endpoint",
+      "preset": "Local-Fast-Preset",
+      "maxResponseSizeInTokens": 6000,
+      "addUserTurnTemplate": false,
+      "addDiscussionIdTimestampsForLLM": false,
+      "returnToUser": true
+    }
+  ]
+}
